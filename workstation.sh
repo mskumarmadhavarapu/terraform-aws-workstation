@@ -58,5 +58,5 @@ cd eksctl
 sudo -u ec2-user /usr/local/bin/eksctl create cluster -f eks.yaml
 
 # Authenticate kubectl with the cluster
-aws eks update-kubeconfig --region us-east-1 --name roboshop
-sudo kubectl get nodes
+sudo -u aws eks update-kubeconfig --region us-east-1 --name roboshop
+sudo -u kubectl get nodes
